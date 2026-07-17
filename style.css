@@ -1,0 +1,63 @@
+body {
+    background-color: #f5efe6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #4a3f35;
+}
+
+.navbar {
+    background-color: #b09b85;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand, .nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    color: #f5efe6 !important;
+}
+
+.footer {
+    background-color: #8e7f6e;
+    color: #ffffff;
+    padding: 15px 0;
+    margin-top: auto;
+}
+
+.card-custom {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(142, 127, 110, 0.1);
+    background-color: #ffffff;
+}
+
+/* Tombol Utama (Warna Coklat Caramel Terang yang Jelas) */
+.btn-primary {
+    background-color: #a0846c !important;
+    border-color: #a0846c !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:hover {
+    background-color: #8a6f58 !important;
+    border-color: #8a6f58 !important;
+}
+
+/* --- Kartu Statistik Dashboard --- */
+
+/* Total Data (Coklat Medium Warm) */
+.bg-primary {
+    background-color: #bd9b7d !important;
+}
+
+/* Kondisi Baik (Hijau Zaitun Soft yang Jelas) */
+.bg-success {
+    background-color: #828c64 !important;
+}
+
+/* Kondisi Rusak (Terracotta Clay Soft) */
+.bg-danger {
+    background-color: #c97d60 !important;
+}
